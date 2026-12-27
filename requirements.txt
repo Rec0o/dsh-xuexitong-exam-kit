@@ -1,0 +1,2 @@
+# Optional: websocket-client is already vendored in _vendor/ (works without pip).
+websocket-client>=1.8

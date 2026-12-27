@@ -1,0 +1,1518 @@
+{
+  "screenshot_bytes": 16156,
+  "time": "2026-12-27 15:11:45",
+  "n_questions": 85,
+  "byte_identical_semantics": "synthetic local page; selectors validated against a local real-page DOM sample (.questionLi/.answerBg/.num_option/.answer_p)",
+  "single_question_extract_ms_incl_cdp": 1.15,
+  "full_85_questions_extract_ms_incl_cdp": 11.0,
+  "screenshot_roundtrip_ms": 29.3,
+  "fill_total_s": 5.636,
+  "fill_avg_ms_per_q": 66.3,
+  "fill_p50_ms": 66.7,
+  "fill_p95_ms": 68.5,
+  "fill_max_ms": 73.6,
+  "end_state": "85. (单选题, 1.0 分) 第85题：计算 87 + 171 等于多少？\nA\n261\nB\n258\nC\n259\nD\n257",
+  "saved_answer_count": 85,
+  "answer_mismatches": [],
+  "notes": "Each fill row = extract state + real mousePressed/mouseReleased on option + real click on next + poll until DOM question changes. Delay_MS=0; real server/fetch latency should be added per transition.",
+  "fill_rows_sample": [
+    {
+      "i": 1,
+      "qid": "syn001",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 16.3,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.9,
+      "total_ms": 73.6
+    },
+    {
+      "i": 2,
+      "qid": "syn002",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 8.4,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.5,
+      "total_ms": 65.1
+    },
+    {
+      "i": 3,
+      "qid": "syn003",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.0,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.7,
+      "total_ms": 66.9
+    }
+  ],
+  "all_rows": [
+    {
+      "i": 1,
+      "qid": "syn001",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 16.3,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.9,
+      "total_ms": 73.6
+    },
+    {
+      "i": 2,
+      "qid": "syn002",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 8.4,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.5,
+      "total_ms": 65.1
+    },
+    {
+      "i": 3,
+      "qid": "syn003",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.0,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.7,
+      "total_ms": 66.9
+    },
+    {
+      "i": 4,
+      "qid": "syn004",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 9.1,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.0,
+      "total_ms": 66.6
+    },
+    {
+      "i": 5,
+      "qid": "syn005",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 8.9,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.3,
+      "total_ms": 65.3
+    },
+    {
+      "i": 6,
+      "qid": "syn006",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 11.3,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.9,
+      "total_ms": 67.2
+    },
+    {
+      "i": 7,
+      "qid": "syn007",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 9.9,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.3,
+      "total_ms": 66.5
+    },
+    {
+      "i": 8,
+      "qid": "syn008",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.5,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.7,
+      "total_ms": 67.2
+    },
+    {
+      "i": 9,
+      "qid": "syn009",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 9.9,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.0,
+      "total_ms": 67.4
+    },
+    {
+      "i": 10,
+      "qid": "syn010",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 8.8,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.0,
+      "total_ms": 65.0
+    },
+    {
+      "i": 11,
+      "qid": "syn011",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.6,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.3,
+      "total_ms": 67.5
+    },
+    {
+      "i": 12,
+      "qid": "syn012",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 9.3,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.1,
+      "total_ms": 65.9
+    },
+    {
+      "i": 13,
+      "qid": "syn013",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 12.0,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.3,
+      "total_ms": 67.4
+    },
+    {
+      "i": 14,
+      "qid": "syn014",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.4,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.3,
+      "total_ms": 67.5
+    },
+    {
+      "i": 15,
+      "qid": "syn015",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 9.8,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.9,
+      "total_ms": 65.9
+    },
+    {
+      "i": 16,
+      "qid": "syn016",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.5,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.8,
+      "total_ms": 67.4
+    },
+    {
+      "i": 17,
+      "qid": "syn017",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 9.3,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.1,
+      "total_ms": 65.5
+    },
+    {
+      "i": 18,
+      "qid": "syn018",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.2,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.9,
+      "total_ms": 66.0
+    },
+    {
+      "i": 19,
+      "qid": "syn019",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 11.2,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.4,
+      "total_ms": 67.1
+    },
+    {
+      "i": 20,
+      "qid": "syn020",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.6,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.2,
+      "total_ms": 67.8
+    },
+    {
+      "i": 21,
+      "qid": "syn021",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 10.1,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.5,
+      "total_ms": 64.8
+    },
+    {
+      "i": 22,
+      "qid": "syn022",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 11.7,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 37.3,
+      "total_ms": 70.0
+    },
+    {
+      "i": 23,
+      "qid": "syn023",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 7.6,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.6,
+      "total_ms": 64.8
+    },
+    {
+      "i": 24,
+      "qid": "syn024",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 9.8,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.1,
+      "total_ms": 66.3
+    },
+    {
+      "i": 25,
+      "qid": "syn025",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 10.9,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.2,
+      "total_ms": 66.3
+    },
+    {
+      "i": 26,
+      "qid": "syn026",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.9,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.8,
+      "total_ms": 66.0
+    },
+    {
+      "i": 27,
+      "qid": "syn027",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 11.1,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.3,
+      "total_ms": 67.5
+    },
+    {
+      "i": 28,
+      "qid": "syn028",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.7,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.0,
+      "total_ms": 66.7
+    },
+    {
+      "i": 29,
+      "qid": "syn029",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 10.8,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.0,
+      "total_ms": 66.8
+    },
+    {
+      "i": 30,
+      "qid": "syn030",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.5,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.1,
+      "total_ms": 67.7
+    },
+    {
+      "i": 31,
+      "qid": "syn031",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 9.3,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.8,
+      "total_ms": 65.5
+    },
+    {
+      "i": 32,
+      "qid": "syn032",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 11.4,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.8,
+      "total_ms": 68.1
+    },
+    {
+      "i": 33,
+      "qid": "syn033",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 9.3,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.9,
+      "total_ms": 64.5
+    },
+    {
+      "i": 34,
+      "qid": "syn034",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.8,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.7,
+      "total_ms": 68.2
+    },
+    {
+      "i": 35,
+      "qid": "syn035",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.0,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.9,
+      "total_ms": 64.9
+    },
+    {
+      "i": 36,
+      "qid": "syn036",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 11.0,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.9,
+      "total_ms": 67.0
+    },
+    {
+      "i": 37,
+      "qid": "syn037",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 11.5,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.0,
+      "total_ms": 66.8
+    },
+    {
+      "i": 38,
+      "qid": "syn038",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.6,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.6,
+      "total_ms": 67.5
+    },
+    {
+      "i": 39,
+      "qid": "syn039",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.4,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.8,
+      "total_ms": 66.1
+    },
+    {
+      "i": 40,
+      "qid": "syn040",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.9,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.5,
+      "total_ms": 66.7
+    },
+    {
+      "i": 41,
+      "qid": "syn041",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 10.5,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 37.0,
+      "total_ms": 68.5
+    },
+    {
+      "i": 42,
+      "qid": "syn042",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 8.3,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.0,
+      "total_ms": 64.5
+    },
+    {
+      "i": 43,
+      "qid": "syn043",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.7,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.7,
+      "total_ms": 66.7
+    },
+    {
+      "i": 44,
+      "qid": "syn044",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.5,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.6,
+      "total_ms": 66.3
+    },
+    {
+      "i": 45,
+      "qid": "syn045",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 11.6,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.6,
+      "total_ms": 66.3
+    },
+    {
+      "i": 46,
+      "qid": "syn046",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 11.4,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.0,
+      "total_ms": 67.8
+    },
+    {
+      "i": 47,
+      "qid": "syn047",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 11.5,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.4,
+      "total_ms": 66.3
+    },
+    {
+      "i": 48,
+      "qid": "syn048",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.4,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.8,
+      "total_ms": 67.4
+    },
+    {
+      "i": 49,
+      "qid": "syn049",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 10.8,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.4,
+      "total_ms": 66.5
+    },
+    {
+      "i": 50,
+      "qid": "syn050",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.6,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.6,
+      "total_ms": 65.4
+    },
+    {
+      "i": 51,
+      "qid": "syn051",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 11.6,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.3,
+      "total_ms": 69.0
+    },
+    {
+      "i": 52,
+      "qid": "syn052",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 9.1,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.9,
+      "total_ms": 66.1
+    },
+    {
+      "i": 53,
+      "qid": "syn053",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 9.3,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.0,
+      "total_ms": 65.2
+    },
+    {
+      "i": 54,
+      "qid": "syn054",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.5,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.3,
+      "total_ms": 66.8
+    },
+    {
+      "i": 55,
+      "qid": "syn055",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 11.5,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.6,
+      "total_ms": 66.3
+    },
+    {
+      "i": 56,
+      "qid": "syn056",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 11.2,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.3,
+      "total_ms": 68.4
+    },
+    {
+      "i": 57,
+      "qid": "syn057",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 9.5,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.1,
+      "total_ms": 65.4
+    },
+    {
+      "i": 58,
+      "qid": "syn058",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 11.5,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.0,
+      "total_ms": 66.8
+    },
+    {
+      "i": 59,
+      "qid": "syn059",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.8,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.5,
+      "total_ms": 67.7
+    },
+    {
+      "i": 60,
+      "qid": "syn060",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.5,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.2,
+      "total_ms": 66.0
+    },
+    {
+      "i": 61,
+      "qid": "syn061",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 11.2,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.6,
+      "total_ms": 66.9
+    },
+    {
+      "i": 62,
+      "qid": "syn062",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.4,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.2,
+      "total_ms": 65.0
+    },
+    {
+      "i": 63,
+      "qid": "syn063",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 11.6,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.3,
+      "total_ms": 67.9
+    },
+    {
+      "i": 64,
+      "qid": "syn064",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.6,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.2,
+      "total_ms": 65.8
+    },
+    {
+      "i": 65,
+      "qid": "syn065",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 11.4,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.4,
+      "total_ms": 68.6
+    },
+    {
+      "i": 66,
+      "qid": "syn066",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 9.9,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.2,
+      "total_ms": 66.9
+    },
+    {
+      "i": 67,
+      "qid": "syn067",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 9.6,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.3,
+      "total_ms": 65.1
+    },
+    {
+      "i": 68,
+      "qid": "syn068",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 11.1,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.8,
+      "total_ms": 68.1
+    },
+    {
+      "i": 69,
+      "qid": "syn069",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 9.4,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.0,
+      "total_ms": 65.7
+    },
+    {
+      "i": 70,
+      "qid": "syn070",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.4,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.3,
+      "total_ms": 68.1
+    },
+    {
+      "i": 71,
+      "qid": "syn071",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 8.2,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.7,
+      "total_ms": 64.5
+    },
+    {
+      "i": 72,
+      "qid": "syn072",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 12.2,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.4,
+      "total_ms": 66.5
+    },
+    {
+      "i": 73,
+      "qid": "syn073",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 10.9,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 36.5,
+      "total_ms": 68.5
+    },
+    {
+      "i": 74,
+      "qid": "syn074",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 9.2,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.9,
+      "total_ms": 65.3
+    },
+    {
+      "i": 75,
+      "qid": "syn075",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.6,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.2,
+      "total_ms": 66.9
+    },
+    {
+      "i": 76,
+      "qid": "syn076",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.9,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.4,
+      "total_ms": 65.4
+    },
+    {
+      "i": 77,
+      "qid": "syn077",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 11.2,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.4,
+      "total_ms": 67.9
+    },
+    {
+      "i": 78,
+      "qid": "syn078",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 11.1,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 33.8,
+      "total_ms": 65.9
+    },
+    {
+      "i": 79,
+      "qid": "syn079",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 11.0,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.8,
+      "total_ms": 67.3
+    },
+    {
+      "i": 80,
+      "qid": "syn080",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 10.8,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.3,
+      "total_ms": 67.1
+    },
+    {
+      "i": 81,
+      "qid": "syn081",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 10.2,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 34.0,
+      "total_ms": 65.8
+    },
+    {
+      "i": 82,
+      "qid": "syn082",
+      "answer": "B",
+      "clicked": [
+        {
+          "label": "B",
+          "locate_click_ms": 10.3,
+          "xy": [
+            623,
+            175.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.6,
+      "total_ms": 66.8
+    },
+    {
+      "i": 83,
+      "qid": "syn083",
+      "answer": "C",
+      "clicked": [
+        {
+          "label": "C",
+          "locate_click_ms": 10.8,
+          "xy": [
+            623,
+            232.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.8,
+      "total_ms": 67.9
+    },
+    {
+      "i": 84,
+      "qid": "syn084",
+      "answer": "D",
+      "clicked": [
+        {
+          "label": "D",
+          "locate_click_ms": 9.5,
+          "xy": [
+            623,
+            289.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 35.3,
+      "total_ms": 65.8
+    },
+    {
+      "i": 85,
+      "qid": "syn085",
+      "answer": "A",
+      "clicked": [
+        {
+          "label": "A",
+          "locate_click_ms": 10.5,
+          "xy": [
+            623,
+            118.3
+          ]
+        }
+      ],
+      "next_click_plus_wait_ms": 0.0,
+      "total_ms": 31.6
+    }
+  ]
+}

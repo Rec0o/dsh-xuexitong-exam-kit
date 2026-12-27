@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+answers.json
+answers.result.json
+questions.json
+*.log
+.DS_Store
